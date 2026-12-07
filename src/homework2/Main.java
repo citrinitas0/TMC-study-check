@@ -62,10 +62,10 @@ public class Main {
         System.out.println("Введите положительное число: ");
         int z = input.nextInt();
         if (z < 1) {
-            System.out.println("Число не положительное.");
+            System.out.println("Число не положительное."); //Необходима проверка!
         } else {
-            int z1 = z;
-            for (int i = 0; i < z1; i++){
+            int z2 = z;
+            for (int i = 0; i < z2; i++){
                 z+=i;
             }
             System.out.println(z);
